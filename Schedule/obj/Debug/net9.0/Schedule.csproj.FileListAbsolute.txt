@@ -1,0 +1,11 @@
+/home/ivan/projects/Lab1Schedule/Schedule/bin/Debug/net9.0/Schedule.deps.json
+/home/ivan/projects/Lab1Schedule/Schedule/bin/Debug/net9.0/Schedule.dll
+/home/ivan/projects/Lab1Schedule/Schedule/bin/Debug/net9.0/Schedule.pdb
+/home/ivan/projects/Lab1Schedule/Schedule/obj/Debug/net9.0/Schedule.GeneratedMSBuildEditorConfig.editorconfig
+/home/ivan/projects/Lab1Schedule/Schedule/obj/Debug/net9.0/Schedule.AssemblyInfoInputs.cache
+/home/ivan/projects/Lab1Schedule/Schedule/obj/Debug/net9.0/Schedule.AssemblyInfo.cs
+/home/ivan/projects/Lab1Schedule/Schedule/obj/Debug/net9.0/Schedule.csproj.CoreCompileInputs.cache
+/home/ivan/projects/Lab1Schedule/Schedule/obj/Debug/net9.0/Schedule.dll
+/home/ivan/projects/Lab1Schedule/Schedule/obj/Debug/net9.0/refint/Schedule.dll
+/home/ivan/projects/Lab1Schedule/Schedule/obj/Debug/net9.0/Schedule.pdb
+/home/ivan/projects/Lab1Schedule/Schedule/obj/Debug/net9.0/ref/Schedule.dll
